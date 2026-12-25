@@ -1,6 +1,5 @@
 7zip
-android-tools
-android-udev
+nnn
 archiso
 arduino-cli
 aria2
