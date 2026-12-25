@@ -95,6 +95,7 @@ playerctl
 postgresql-libs
 python-pip
 python-pyserial
+qbittorrent
 qemu-desktop
 qrencode
 qt6-serialport
