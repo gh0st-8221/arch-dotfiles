@@ -5,12 +5,16 @@
     "pkehgijcmpdhfbdbbnkijodmdjhbjlgp;https://clients2.google.com/service/update2/crx",
     "ghmbeldphafepmbegfdlkpapadhbakde;https://clients2.google.com/service/update2/crx",
     "mnjggcdmjocbbbhaepdhchncahnbgone;https://clients2.google.com/service/update2/crx",
-    "ddkjiahejlhfcafbddmgiahcphecmpfh;https://clients2.google.com/service/update2/crx"
+    "ddkjiahejlhfcafbddmgiahcphecmpfh;https://clients2.google.com/service/update2/crx",
+    "nffaoalbilbmmfgbnbgppjihopabppdk;https://clients2.google.com/service/update2/crx",
+    "glpnckhjbfngfppielmpjehionblcpph;https://clients2.google.com/service/update2/crx"
   ],
   "HomepageIsNewTabPage": false,
   "HomepageLocation": "chrome://newtab",
   "ShowHomeButton": false,
   "NewTabPageLocation": "chrome://newtab",
   "RestoreOnStartup": 4,
-  "RestoreOnStartupURLs": ["chrome://newtab"]
+  "RestoreOnStartupURLs": [
+    "chrome://newtab"
+  ]
 }
